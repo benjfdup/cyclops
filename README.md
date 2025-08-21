@@ -1,6 +1,8 @@
 ### A Cyclic Loss for the Conditioning of Peptide Structures.
 
-Code to be released soon. See our paper in the meantime
+Code to be released soon. See our preprint in the meantime
+
+Link: https://www.biorxiv.org/content/10.1101/2025.08.15.670426v1
 
 ```
 @article {CycLOPS,
